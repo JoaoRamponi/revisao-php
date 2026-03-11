@@ -1,4 +1,5 @@
 <title> SITE do João </title>
+
 <?php
 echo "Revisao Prova";
 
@@ -13,4 +14,14 @@ if  ($nota >= 6) {
 
 for ($i = 1; $i <= 3; $i++) {
     echo " Rodada$i";
+}
+
+$x = 0;
+while ($x <= 15) {
+    echo "$x João Lindo ";
+    $x++;
+}
+
+for ($i = 1; $i <= 100; $i++) {
+    echo "$i For e melhor que While, ";
 }
