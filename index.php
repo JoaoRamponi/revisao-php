@@ -23,5 +23,5 @@ while ($x <= 15) {
 }
 
 for ($i = 1; $i <= 100; $i++) {
-    echo "$i For e melhor que While, ";
+    echo "$i For e melhor que While ";
 }
